@@ -25,13 +25,8 @@ const corsOptions = {
     'http://127.0.0.1:5173',
 
     // PROD
-    'https://backend.grandhotelaeroport.com',
-    'https://grandhotelaeroport.com',
-    'https://www.grandhotelaeroport.com',
-    'https://admin.grandhotelaeroport.com',
-    'https://admin.grandhotelcitydouala.com',
-    'https://api.grandhotelcitydouala.com',
-    'https://grandhotelcitydouala.com'
+    'https://https://api.city.grandhoteldla.site',
+  
   ],
   credentials: true,
   optionsSuccessStatus: 200
