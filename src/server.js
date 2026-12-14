@@ -25,8 +25,8 @@ const corsOptions = {
     'http://127.0.0.1:5173',
 
     // PROD
-    'https://https://api.city.grandhoteldla.site',
-  
+    'https://admin.city.grandhoteldla.site',
+    'https://city.grandhoteldla.site',   // front public : à vérifier
   ],
   credentials: true,
   optionsSuccessStatus: 200
